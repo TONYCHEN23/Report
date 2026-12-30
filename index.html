@@ -287,11 +287,11 @@ body{-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale;text-r
   --serif:"Songti SC","Noto Serif SC","STSong",serif;
 }
 .slide{background:var(--ink);color:var(--bone);font-family:var(--sans);
-  --bg:var(--ink); --fg:var(--bone); --muted:var(--muted); --line:var(--line);
+  --bg:var(--ink); --fg:var(--bone); --muted:#98A2AE; --line:rgba(242,239,230,.18);
   --accent:var(--cyan); --accent2:var(--violet); --accent3:var(--amber);
 }
 .slide.paper{background:var(--paper);color:var(--ink);
-  --bg:var(--paper); --fg:var(--ink); --muted:var(--muted-ink); --line:var(--line-ink);
+  --bg:var(--paper); --fg:var(--ink); --muted:#6E685D; --line:rgba(7,8,13,.18);
   --accent:var(--teal); --accent2:var(--violet-ink); --accent3:var(--amber-ink);
 }
 .slide>*{position:absolute}
@@ -425,15 +425,21 @@ body{-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale;text-r
 
 /* 07 metaphor */
 .s7 .kick{left:120px;top:168px}
-.s7 .h{left:108px;top:218px;width:1040px;font-size:120px}
+.s7 .h{left:108px;top:218px;width:1100px;font-size:120px}
 .s7 .h em{color:var(--amber)}
-.s7 .neq{left:1170px;top:190px;font-size:300px;font-weight:800;line-height:1;color:var(--cyan);z-index:2}
-.s7 .col{top:620px;width:520px;padding-top:18px;border-top:1px solid var(--line)}
-.s7 .left{left:120px}
-.s7 .right{left:1280px}
-.s7 .col h3{font-family:var(--zh);font-weight:900;font-size:32px;color:var(--bone)}
-.s7 .col p{margin-top:10px;font-size:20px;line-height:1.65;color:var(--muted)}
-.s7 .note{left:120px;bottom:92px;width:1500px;font-size:20px;color:var(--muted)}
+.s7 .rule{left:120px;top:556px;width:1680px;height:1px;background:var(--line);transform-origin:0 50%}
+.s7 .div{left:959px;top:556px;width:1px;height:304px;background:var(--line);transform-origin:50% 0}
+.s7 .entry{top:600px;width:680px;z-index:2}
+.s7 .e1{left:120px;--c:var(--cyan)}
+.s7 .e2{left:1120px;--c:var(--violet)}
+.s7 .entry .lbl{display:flex;align-items:center;gap:12px;font-family:var(--zh);font-weight:900;font-size:26px;letter-spacing:.04em;color:var(--c)}
+.s7 .entry .lbl i{display:block;width:12px;height:12px;border-radius:50%;background:var(--c);flex:none}
+.s7 .entry .lbl small{font-family:var(--sans);font-weight:700;font-size:13px;letter-spacing:.22em;text-transform:uppercase;color:var(--muted);margin-left:4px}
+.s7 .entry b{display:block;margin-top:12px;font-family:var(--zh);font-weight:900;font-size:112px;line-height:1.06;letter-spacing:.03em;color:var(--bone)}
+.s7 .entry p{margin-top:18px;font-size:24px;line-height:1.68;color:var(--muted)}
+.s7 .tag{left:0;top:694px;width:1920px;text-align:center;z-index:3;font-size:19px;letter-spacing:.12em;color:var(--muted)}
+.s7 .tag span{padding:0 24px;background:var(--bg)}
+.s7 .note{left:120px;bottom:92px;width:1600px;font-size:20px;color:var(--muted)}
 
 /* 08 time */
 .s8 .kick{left:120px;top:168px}
@@ -659,10 +665,20 @@ body{-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale;text-r
   <div class="logo"><i></i><i></i><i></i><span>Entropy Art</span></div>
   <div class="kick a" style="--d:.1s">Part I · 熵与艺术 / 04</div>
   <h2 class="h a" style="--d:.2s">负熵是隐喻，<br>不是<em>测量</em>。</h2>
-  <div class="neq a" style="--a:zoom;--d:.4s">≠</div>
-  <div class="col left a" style="--d:.45s"><h3>物理系统</h3><p>低熵指系统的物理状态，<br>和好不好看无关。</p></div>
-  <div class="col right a" style="--d:.55s"><h3>艺术作品</h3><p>低熵指关系清楚、有组织，<br>和热力学无关。</p></div>
-  <div class="note a" style="--d:.7s">整齐的点阵未必低熵，泼墨也未必高熵：热力学熵不能凭画面判断。</div>
+  <div class="rule a" style="--a:grow-x;--d:.35s"></div>
+  <div class="div a" style="--a:grow-y;--d:.45s"></div>
+  <div class="entry e1 a" style="--d:.5s">
+    <div class="lbl"><i></i>物理系统<small>Physics</small></div>
+    <b>低熵</b>
+    <p>指系统的物理状态，<br>和好不好看无关。</p>
+  </div>
+  <div class="entry e2 a" style="--d:.6s">
+    <div class="lbl"><i></i>艺术作品<small>Artwork</small></div>
+    <b>低熵</b>
+    <p>指关系清楚、有组织，<br>和热力学无关。</p>
+  </div>
+  <div class="tag a" style="--a:fade;--d:.75s"><span>同一个词，两套用法</span></div>
+  <div class="note a" style="--d:.85s">整齐的点阵未必低熵，泼墨也未必高熵：热力学熵不能凭画面判断。</div>
   <div class="pg" data-pg></div>
 </section>
 
